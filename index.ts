@@ -8,7 +8,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const SKILL_ID = "projectdocs2";
 const SKILL_NAME = "projectdocs2";
 const SKILL_DESCRIPTION =
-  "Подготовка и сопровождение проектной документации: README, STATUS, требования, план, оценка, карта продвижения и отчёты.";
+  "Подготовка и сопровождение проектной документации: согласование комплекта, README, STATUS, журнал решений, требования, план, оценка, карта продвижения, диаграммы и отчёты.";
 const SKILL_PATH = join(HERE, "skills", "projectdocs2", "SKILL.md");
 const TEMPLATES_DIR = join(HERE, "skills", "projectdocs2", "templates");
 const STATE_DIR = join(homedir(), ".local", "state-oc2", "opencode", "projectdocs2");
